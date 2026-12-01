@@ -30,7 +30,7 @@ maven.buildMavenPackage {
 
   # Hash of Maven dependencies.
   # mvnHash = lib.fakeHash;
-  mvnHash = "sha256-NKJ4Nz8cfx4wrhexVGOPLyqzIm3jZ6EcNl27Rqar2Rs";
+  mvnHash = "sha256-vYeidneFCmXW04FoBmf3gLARMgEi92AbJyNd2kRUBUE=";
 
   nativeBuildInputs = runtimeDeps;
 
